@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="Admin Unlocker — Windows Utility" width="100%">
-
 # Admin Unlocker
 
 **A Windows utility for system administration, diagnostics, and management.**
