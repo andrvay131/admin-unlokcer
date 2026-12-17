@@ -14,7 +14,7 @@
 
 Admin Unlocker is a Windows desktop utility developed by ANDRVAY. It brings together tools for inspecting and managing Windows startup items, processes, registry data, system restrictions, and recovery information.
 
-**Current version: 4.2**
+**Current program version: 4.2**
 
 ## Capabilities
 
@@ -27,12 +27,16 @@ Admin Unlocker is a Windows desktop utility developed by ANDRVAY. It brings toge
 
 Some operations can modify Windows system state and may require administrator privileges. Review each operation before applying it.
 
+## Source
+
+The main application source file and current build scripts/configuration available from this project have been published in the repository. The checked-in resource metadata and available executable identify themselves as version **1.0.0.0**; they have not been presented as a verified 4.2 build.
+
 ## Official links
 
 - **ANDRVAY website:** [andrvay.site](https://andrvay.site/)
 - **Admin Unlocker page:** A direct product page URL could not be confirmed; it will be linked here when verified.
 
-Source code and application binaries are not yet published in this repository. No GitHub release is available yet.
+No verified GitHub release asset for version 4.2 is currently available.
 
 ## Contact
 
