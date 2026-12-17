@@ -1,0 +1,38 @@
+#define IDR_FLUENT_ICONS_REGULAR 101
+#define IDR_WEBVIEW2_LOADER 102
+#define IDR_ADMIN_UNLOCKER_AUTO 103
+
+1 ICON "admin_unlocker_classic.ico"
+IDR_FLUENT_ICONS_REGULAR RCDATA "assets\\fluent-system-icons\\pack\\fluentui-system-icons-main\\fonts\\FluentSystemIcons-Regular.ttf"
+IDR_WEBVIEW2_LOADER RCDATA "required.dll"
+IDR_ADMIN_UNLOCKER_AUTO RCDATA "build\\AdminUnlockerAutoBundle\\AdminUnlockerAuto.exe"
+
+1 VERSIONINFO
+ FILEVERSION 1,0,0,0
+ PRODUCTVERSION 1,0,0,0
+ FILEFLAGSMASK 0x3fL
+ FILEFLAGS 0x0L
+ FILEOS 0x00040004L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "041904B0"
+        BEGIN
+            VALUE "CompanyName", "Admin Unlocker Project\0"
+            VALUE "FileDescription", "Windows diagnostics and recovery utility\0"
+            VALUE "FileVersion", "1.0.0.0\0"
+            VALUE "InternalName", "AdminUnlocker\0"
+            VALUE "LegalCopyright", "Copyright (C) 2026 Admin Unlocker Project\0"
+            VALUE "OriginalFilename", "AdminUnlocker.exe\0"
+            VALUE "ProductName", "Admin Unlocker\0"
+            VALUE "ProductVersion", "1.0.0.0\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0419, 1200
+    END
+END
+
