@@ -30,9 +30,9 @@ Some operations can modify Windows system state and may require administrator pr
 ## Official links
 
 - **ANDRVAY website:** [andrvay.site](https://andrvay.site/)
-- **Admin Unlocker page:** A direct product page URL could not be independently confirmed; it will be linked here when verified.
+- **Admin Unlocker page:** A direct product page URL could not be confirmed; it will be linked here when verified.
 
-This repository currently presents the project. Source code and application binaries are not included.
+Source code and application binaries are not yet published in this repository. No GitHub release is available yet.
 
 ## Contact
 
